@@ -35,7 +35,7 @@ class ScheduleWidgetProvider : AppWidgetProvider() {
         val action = intent.action ?: return
         if (action == ACTION_TICK ||
             action == Intent.ACTION_BOOT_COMPLETED ||
-            action == ACTION_TIME_CHANGED
+            action == Intent.ACTION_TIME_CHANGED ||
             action == Intent.ACTION_TIMEZONE_CHANGED
         ) {
             updateAllWidgets(context)
